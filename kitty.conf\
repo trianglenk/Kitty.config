@@ -426,7 +426,7 @@ tab_bar_margin_width 0
 tab_bar_margin_height 4 4
 
 # Цвет фона панели вкладок
-tab_bar_background #3B4252
+tab_bar_background none
 
 # Цвет текста активной вкладки
 active_tab_foreground #3B4252
